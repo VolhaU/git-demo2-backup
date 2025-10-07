@@ -7,3 +7,5 @@ It's the trip keeps us alive
 New content
 New branch
 New branch 2
+
+New to feature 1
